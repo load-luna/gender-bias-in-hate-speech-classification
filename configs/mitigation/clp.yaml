@@ -1,0 +1,12 @@
+# Weight the mean absolute change in the binary logit margin by clp_lambda.
+mitigation:
+  clp:
+    enabled: true
+    clp_lambda: 0.1
+    target_gender:
+    - 0
+    - 1
+    - 2
+    exclude_grammar_uncertain: true
+    compute_pairing_at_zero: false
+

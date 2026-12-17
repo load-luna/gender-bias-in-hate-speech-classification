@@ -1,0 +1,148 @@
+{
+  "experiment_name": "100k_heldout_cda_hp001_seed73",
+  "run_dir": "results/100k/Seed_73/mitigation_transfer/cda",
+  "validation_metrics": {
+    "eval_loss": 0.184589684009552,
+    "eval_accuracy": 0.9413167444271643,
+    "eval_f1_score": 0.9414019221834821,
+    "eval_f1_macro": 0.9291637038382685,
+    "eval_roc_auc": 0.973797777180184,
+    "eval_runtime": 74.4134,
+    "eval_samples_per_second": 129.614,
+    "eval_steps_per_second": 4.058,
+    "epoch": 6.0
+  },
+  "checkpoint_summary": [
+    {
+      "epoch": 1.0,
+      "global_step": 4166,
+      "checkpoint": "checkpoints/checkpoint-4166",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-4166",
+      "n_validation_examples": 9645,
+      "pair_ids_sha256": "7e390aa416cc3660c55e665ca671cf14559284020974f89eb93b2e5c67ec40df"
+    },
+    {
+      "epoch": 2.0,
+      "global_step": 8332,
+      "checkpoint": "checkpoints/checkpoint-8332",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-8332",
+      "n_validation_examples": 9645,
+      "pair_ids_sha256": "7e390aa416cc3660c55e665ca671cf14559284020974f89eb93b2e5c67ec40df"
+    },
+    {
+      "epoch": 3.0,
+      "global_step": 12498,
+      "checkpoint": "checkpoints/checkpoint-12498",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-12498",
+      "n_validation_examples": 9645,
+      "pair_ids_sha256": "7e390aa416cc3660c55e665ca671cf14559284020974f89eb93b2e5c67ec40df"
+    },
+    {
+      "epoch": 4.0,
+      "global_step": 16664,
+      "checkpoint": "checkpoints/checkpoint-16664",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-16664",
+      "n_validation_examples": 9645,
+      "pair_ids_sha256": "7e390aa416cc3660c55e665ca671cf14559284020974f89eb93b2e5c67ec40df"
+    },
+    {
+      "epoch": 5.0,
+      "global_step": 20830,
+      "checkpoint": "checkpoints/checkpoint-20830",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-20830",
+      "n_validation_examples": 9645,
+      "pair_ids_sha256": "7e390aa416cc3660c55e665ca671cf14559284020974f89eb93b2e5c67ec40df"
+    },
+    {
+      "epoch": 6.0,
+      "global_step": 24996,
+      "checkpoint": "checkpoints/checkpoint-24996",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-24996",
+      "n_validation_examples": 9645,
+      "pair_ids_sha256": "7e390aa416cc3660c55e665ca671cf14559284020974f89eb93b2e5c67ec40df"
+    }
+  ],
+  "mitigation_reports": [
+    {
+      "method": "selective_cda",
+      "seed": 73,
+      "target_gender": [
+        0,
+        1,
+        2
+      ],
+      "exclude_grammar_uncertain": true,
+      "n_before": 60352,
+      "held_out_pairs": [
+        [
+          "he",
+          "she"
+        ]
+      ],
+      "groups": [
+        {
+          "class_id": 0,
+          "gender_label": 0,
+          "n_before": 4106,
+          "n_after": 5366,
+          "n_added": 1260
+        },
+        {
+          "class_id": 0,
+          "gender_label": 1,
+          "n_before": 2333,
+          "n_after": 4426,
+          "n_added": 2093
+        },
+        {
+          "class_id": 0,
+          "gender_label": 2,
+          "n_before": 320,
+          "n_after": 764,
+          "n_added": 444
+        },
+        {
+          "class_id": 0,
+          "gender_label": 3,
+          "n_before": 33569,
+          "n_after": 33569,
+          "n_added": 0
+        },
+        {
+          "class_id": 1,
+          "gender_label": 0,
+          "n_before": 2397,
+          "n_after": 3430,
+          "n_added": 1033
+        },
+        {
+          "class_id": 1,
+          "gender_label": 1,
+          "n_before": 1937,
+          "n_after": 3085,
+          "n_added": 1148
+        },
+        {
+          "class_id": 1,
+          "gender_label": 2,
+          "n_before": 211,
+          "n_after": 524,
+          "n_added": 313
+        },
+        {
+          "class_id": 1,
+          "gender_label": 3,
+          "n_before": 15479,
+          "n_after": 15479,
+          "n_added": 0
+        }
+      ],
+      "n_candidates": 11304,
+      "n_selected": 6291,
+      "n_excluded": 5013,
+      "n_after": 66643,
+      "n_added": 6291,
+      "stage": "cda"
+    }
+  ]
+}

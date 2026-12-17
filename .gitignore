@@ -1,0 +1,93 @@
+# Python and test caches
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Local environments and secrets
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Notebooks, editors and operating systems
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep raw datasets local and retain the fixed split assignments
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+!/data/processed/splits/
+
+# Only inspect the two study datasets and the summary directory
+/results/*
+!/results/3D_Combined/
+!/results/100k/
+!/results/thesis/
+/results/*/**
+!/results/*/**/
+
+# Study summaries, including per-seed metrics
+!/results/thesis/*.csv
+
+# Resolved settings and final LoRA adapters with tokenizer files
+!/results/*/Seed_*/**/config.yaml
+!/results/3D_Combined/Seed_*/**/model/adapter_config.json
+!/results/3D_Combined/Seed_*/**/model/adapter_model.safetensors
+!/results/3D_Combined/Seed_*/**/model/special_tokens_map.json
+!/results/3D_Combined/Seed_*/**/model/tokenizer.json
+!/results/3D_Combined/Seed_*/**/model/tokenizer_config.json
+!/results/3D_Combined/Seed_*/**/model/vocab.txt
+
+# Aggregate metrics for training, validation, tests and checkpoint evaluations
+!/results/*/Seed_*/**/training_metrics.json
+!/results/*/Seed_*/**/validation_metrics.json
+!/results/*/Seed_*/**/loss_components.csv
+!/results/*/Seed_*/**/gender_class_distribution.csv
+!/results/*/Seed_*/**/metrics.json
+!/results/*/Seed_*/**/performance_metrics.csv
+!/results/*/Seed_*/**/class_metrics.csv
+!/results/*/Seed_*/**/confusion_rates.csv
+!/results/*/Seed_*/**/female_minus_male_gaps.csv
+!/results/*/Seed_*/**/counterfactual/counterfactual_metrics.json
+!/results/*/Seed_*/**/counterfactual/counterfactual_fairness_metrics.csv
+!/results/*/Seed_*/**/counterfactual/counterfactual_summary.csv
+!/results/*/Seed_*/**/counterfactual/matrix/gender_label_swap.csv
+!/results/*/Seed_*/**/counterfactual/matrix/prediction_swap__*.csv
+
+# Exclude intermediate weights and predictions by default
+/results/**/checkpoints/
+/results/**/*_predictions*.csv
+/results/**/swap_metadata.csv
+
+# Only reviewed, redacted prediction exports are tracked explicitly.
+# Do not overwrite tracked study files with unmasked local outputs.
+
+# Training outputs and model caches
+/models/
+/logs/
+*.log
+.cache/
+huggingface_cache/
+transformers_cache/
+wandb/
+runs/
+
+# Local drafts and cluster backups
+/docs_old/
+/thesis/
+/megamouth_*.tar.gz
+/megamouth-*.out
+/reevaluate-*.out

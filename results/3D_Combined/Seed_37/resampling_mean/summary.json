@@ -1,0 +1,116 @@
+{
+  "experiment_name": "3d_combined_seed_37_resampling_hp001_seed37",
+  "run_dir": "results/3D_Combined/Seed_37/resampling_mean",
+  "validation_metrics": {
+    "eval_loss": 0.2597998082637787,
+    "eval_accuracy": 0.8980733374766936,
+    "eval_f1_score": 0.8982496323487732,
+    "eval_f1_macro": 0.8960033925131397,
+    "eval_roc_auc": 0.9611020713543861,
+    "eval_runtime": 37.1777,
+    "eval_samples_per_second": 129.836,
+    "eval_steps_per_second": 4.062,
+    "epoch": 6.0
+  },
+  "checkpoint_summary": [
+    {
+      "epoch": 1.0,
+      "global_step": 1800,
+      "checkpoint": "checkpoints/checkpoint-1800",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-1800",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    },
+    {
+      "epoch": 2.0,
+      "global_step": 3600,
+      "checkpoint": "checkpoints/checkpoint-3600",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-3600",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    },
+    {
+      "epoch": 3.0,
+      "global_step": 5400,
+      "checkpoint": "checkpoints/checkpoint-5400",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-5400",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    },
+    {
+      "epoch": 4.0,
+      "global_step": 7200,
+      "checkpoint": "checkpoints/checkpoint-7200",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-7200",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    },
+    {
+      "epoch": 5.0,
+      "global_step": 9000,
+      "checkpoint": "checkpoints/checkpoint-9000",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-9000",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    },
+    {
+      "epoch": 6.0,
+      "global_step": 10800,
+      "checkpoint": "checkpoints/checkpoint-10800",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-10800",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    }
+  ],
+  "mitigation_reports": [
+    {
+      "method": "balance_gender_within_class",
+      "sampling_strategy": "mean",
+      "seed": 37,
+      "target_gender": [
+        0,
+        1
+      ],
+      "n_before": 28794,
+      "n_held_out_unchanged": 0,
+      "groups": [
+        {
+          "class_id": 0,
+          "gender_label": 0,
+          "n_before": 1511,
+          "n_after": 1191,
+          "n_added": 0,
+          "n_removed": 320
+        },
+        {
+          "class_id": 0,
+          "gender_label": 1,
+          "n_before": 870,
+          "n_after": 1190,
+          "n_added": 320,
+          "n_removed": 0
+        },
+        {
+          "class_id": 1,
+          "gender_label": 0,
+          "n_before": 1615,
+          "n_after": 2053,
+          "n_added": 438,
+          "n_removed": 0
+        },
+        {
+          "class_id": 1,
+          "gender_label": 1,
+          "n_before": 2490,
+          "n_after": 2052,
+          "n_added": 0,
+          "n_removed": 438
+        }
+      ],
+      "n_after": 28794,
+      "n_added": 758,
+      "n_removed": 758,
+      "stage": "resampling"
+    }
+  ]
+}

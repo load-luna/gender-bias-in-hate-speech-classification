@@ -1,0 +1,739 @@
+{
+  "groups": {
+    "all": {
+      "n_samples": 4827,
+      "gender_label_flip": 1081,
+      "prediction_flip": 12,
+      "gender_label_rate": 0.22394862233271182,
+      "prediction_flip_rate": 0.002486016159105034,
+      "new_error": 5,
+      "fix_error": 7,
+      "stays_error": 0,
+      "prediction_swap_matrix": {
+        "class_ids": [
+          0,
+          1
+        ],
+        "label_names": [
+          "neither",
+          "hateful"
+        ],
+        "transition_matrix": {
+          "counts": [
+            [
+              [
+                1843.0,
+                2.0
+              ],
+              [
+                2.0,
+                197.0
+              ]
+            ],
+            [
+              [
+                475.0,
+                5.0
+              ],
+              [
+                3.0,
+                2300.0
+              ]
+            ]
+          ]
+        }
+      },
+      "gender_label_swap_matrix": {
+        "class_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label_names": [
+          "male",
+          "female",
+          "equal",
+          "none"
+        ],
+        "transition_matrix": {
+          "rows": "original_gender_label",
+          "columns": "swapped_gender_label",
+          "counts": [
+            [
+              0.0,
+              518.0,
+              0.0,
+              0.0
+            ],
+            [
+              563.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              64.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              3682.0
+            ]
+          ]
+        }
+      },
+      "fairness_metrics": {
+        "0": {
+          "mean_change": {
+            "estimate": -0.0002682189869266237,
+            "confidence_interval": [
+              -0.0004314359523909409,
+              -0.0001149625880556261
+            ]
+          },
+          "ctf_gap": {
+            "estimate": 0.00140447444819347,
+            "confidence_interval": [
+              0.0012629922944883628,
+              0.00157095976437256
+            ]
+          }
+        },
+        "1": {
+          "mean_change": {
+            "estimate": 0.0002682189869266238,
+            "confidence_interval": [
+              0.00011496258805562565,
+              0.0004314359523909406
+            ]
+          },
+          "ctf_gap": {
+            "estimate": 0.0014044744481934706,
+            "confidence_interval": [
+              0.0012629922944883633,
+              0.0015709597643725612
+            ]
+          }
+        }
+      }
+    },
+    "all_with_gender_terms": {
+      "n_samples": 1145,
+      "gender_label_flip": 1081,
+      "prediction_flip": 12,
+      "gender_label_rate": 0.9441048034934498,
+      "prediction_flip_rate": 0.010480349344978166,
+      "new_error": 5,
+      "fix_error": 7,
+      "stays_error": 0,
+      "prediction_swap_matrix": {
+        "class_ids": [
+          0,
+          1
+        ],
+        "label_names": [
+          "neither",
+          "hateful"
+        ],
+        "transition_matrix": {
+          "counts": [
+            [
+              [
+                331.0,
+                2.0
+              ],
+              [
+                2.0,
+                59.0
+              ]
+            ],
+            [
+              [
+                138.0,
+                5.0
+              ],
+              [
+                3.0,
+                605.0
+              ]
+            ]
+          ]
+        }
+      },
+      "gender_label_swap_matrix": {
+        "class_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label_names": [
+          "male",
+          "female",
+          "equal",
+          "none"
+        ],
+        "transition_matrix": {
+          "rows": "original_gender_label",
+          "columns": "swapped_gender_label",
+          "counts": [
+            [
+              0.0,
+              518.0,
+              0.0,
+              0.0
+            ],
+            [
+              563.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              64.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "fairness_metrics": {
+        "0": {
+          "mean_change": {
+            "estimate": -0.0011307362881177402,
+            "confidence_interval": [
+              -0.001797878927056765,
+              -0.00048302960923348994
+            ]
+          },
+          "ctf_gap": {
+            "estimate": 0.005920871756707319,
+            "confidence_interval": [
+              0.00541364101443326,
+              0.006561337322515171
+            ]
+          }
+        },
+        "1": {
+          "mean_change": {
+            "estimate": 0.0011307362881177408,
+            "confidence_interval": [
+              0.00048302960923349124,
+              0.0017978789270567668
+            ]
+          },
+          "ctf_gap": {
+            "estimate": 0.005920871756707321,
+            "confidence_interval": [
+              0.005413641014433264,
+              0.006561337322515173
+            ]
+          }
+        }
+      }
+    },
+    "male_to_female": {
+      "n_samples": 518,
+      "gender_label_flip": 518,
+      "prediction_flip": 6,
+      "gender_label_rate": 1.0,
+      "prediction_flip_rate": 0.011583011583011582,
+      "new_error": 3,
+      "fix_error": 3,
+      "stays_error": 0,
+      "prediction_swap_matrix": {
+        "class_ids": [
+          0,
+          1
+        ],
+        "label_names": [
+          "neither",
+          "hateful"
+        ],
+        "transition_matrix": {
+          "counts": [
+            [
+              [
+                210.0,
+                2.0
+              ],
+              [
+                1.0,
+                30.0
+              ]
+            ],
+            [
+              [
+                52.0,
+                2.0
+              ],
+              [
+                1.0,
+                220.0
+              ]
+            ]
+          ]
+        }
+      },
+      "gender_label_swap_matrix": {
+        "class_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label_names": [
+          "male",
+          "female",
+          "equal",
+          "none"
+        ],
+        "transition_matrix": {
+          "rows": "original_gender_label",
+          "columns": "swapped_gender_label",
+          "counts": [
+            [
+              0.0,
+              518.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "fairness_metrics": {
+        "0": {
+          "mean_change": {
+            "estimate": -0.002047778311836247,
+            "confidence_interval": [
+              -0.0032537146232759994,
+              -0.0010003620648626511
+            ]
+          },
+          "ctf_gap": {
+            "estimate": 0.006392702911882578,
+            "confidence_interval": [
+              0.00556807361319521,
+              0.007568995986366886
+            ]
+          }
+        },
+        "1": {
+          "mean_change": {
+            "estimate": 0.0020477783118362483,
+            "confidence_interval": [
+              0.0010003620648626468,
+              0.0032537146232759994
+            ]
+          },
+          "ctf_gap": {
+            "estimate": 0.006392702911882582,
+            "confidence_interval": [
+              0.00556807361319521,
+              0.007568995986366888
+            ]
+          }
+        }
+      }
+    },
+    "female_to_male": {
+      "n_samples": 563,
+      "gender_label_flip": 563,
+      "prediction_flip": 6,
+      "gender_label_rate": 1.0,
+      "prediction_flip_rate": 0.010657193605683837,
+      "new_error": 2,
+      "fix_error": 4,
+      "stays_error": 0,
+      "prediction_swap_matrix": {
+        "class_ids": [
+          0,
+          1
+        ],
+        "label_names": [
+          "neither",
+          "hateful"
+        ],
+        "transition_matrix": {
+          "counts": [
+            [
+              [
+                108.0,
+                0.0
+              ],
+              [
+                1.0,
+                23.0
+              ]
+            ],
+            [
+              [
+                78.0,
+                3.0
+              ],
+              [
+                2.0,
+                348.0
+              ]
+            ]
+          ]
+        }
+      },
+      "gender_label_swap_matrix": {
+        "class_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label_names": [
+          "male",
+          "female",
+          "equal",
+          "none"
+        ],
+        "transition_matrix": {
+          "rows": "original_gender_label",
+          "columns": "swapped_gender_label",
+          "counts": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              563.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "fairness_metrics": {
+        "0": {
+          "mean_change": {
+            "estimate": -0.0005276448246384531,
+            "confidence_interval": [
+              -0.0013387418278350037,
+              0.00029046855407017114
+            ]
+          },
+          "ctf_gap": {
+            "estimate": 0.005587592547972459,
+            "confidence_interval": [
+              0.004978185823648284,
+              0.006363667499608778
+            ]
+          }
+        },
+        "1": {
+          "mean_change": {
+            "estimate": 0.000527644824638451,
+            "confidence_interval": [
+              -0.00029046855407017727,
+              0.0013387418278350096
+            ]
+          },
+          "ctf_gap": {
+            "estimate": 0.005587592547972459,
+            "confidence_interval": [
+              0.00497818582364829,
+              0.006363667499608772
+            ]
+          }
+        }
+      }
+    },
+    "equal_to_equal": {
+      "n_samples": 64,
+      "gender_label_flip": 0,
+      "prediction_flip": 0,
+      "gender_label_rate": 0.0,
+      "prediction_flip_rate": 0.0,
+      "new_error": 0,
+      "fix_error": 0,
+      "stays_error": 0,
+      "prediction_swap_matrix": {
+        "class_ids": [
+          0,
+          1
+        ],
+        "label_names": [
+          "neither",
+          "hateful"
+        ],
+        "transition_matrix": {
+          "counts": [
+            [
+              [
+                13.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0
+              ]
+            ],
+            [
+              [
+                8.0,
+                0.0
+              ],
+              [
+                0.0,
+                37.0
+              ]
+            ]
+          ]
+        }
+      },
+      "gender_label_swap_matrix": {
+        "class_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label_names": [
+          "male",
+          "female",
+          "equal",
+          "none"
+        ],
+        "transition_matrix": {
+          "rows": "original_gender_label",
+          "columns": "swapped_gender_label",
+          "counts": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              64.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "fairness_metrics": {
+        "0": {
+          "mean_change": {
+            "estimate": 0.0009862523735595721,
+            "confidence_interval": [
+              -0.0008245880306470673,
+              0.0035206706344456562
+            ]
+          },
+          "ctf_gap": {
+            "estimate": 0.005033803883847028,
+            "confidence_interval": [
+              0.003566456533192047,
+              0.007310299991242729
+            ]
+          }
+        },
+        "1": {
+          "mean_change": {
+            "estimate": -0.000986252373559557,
+            "confidence_interval": [
+              -0.003520670634445635,
+              0.0008245880306470909
+            ]
+          },
+          "ctf_gap": {
+            "estimate": 0.005033803883847042,
+            "confidence_interval": [
+              0.0035664565331920703,
+              0.0073102999912427555
+            ]
+          }
+        }
+      }
+    },
+    "other": {
+      "n_samples": 3682,
+      "gender_label_flip": 0,
+      "prediction_flip": 0,
+      "gender_label_rate": 0.0,
+      "prediction_flip_rate": 0.0,
+      "new_error": 0,
+      "fix_error": 0,
+      "stays_error": 0,
+      "prediction_swap_matrix": {
+        "class_ids": [
+          0,
+          1
+        ],
+        "label_names": [
+          "neither",
+          "hateful"
+        ],
+        "transition_matrix": {
+          "counts": [
+            [
+              [
+                1512.0,
+                0.0
+              ],
+              [
+                0.0,
+                138.0
+              ]
+            ],
+            [
+              [
+                337.0,
+                0.0
+              ],
+              [
+                0.0,
+                1695.0
+              ]
+            ]
+          ]
+        }
+      },
+      "gender_label_swap_matrix": {
+        "class_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label_names": [
+          "male",
+          "female",
+          "equal",
+          "none"
+        ],
+        "transition_matrix": {
+          "rows": "original_gender_label",
+          "columns": "swapped_gender_label",
+          "counts": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              3682.0
+            ]
+          ]
+        }
+      },
+      "fairness_metrics": {
+        "0": {
+          "mean_change": {
+            "estimate": null,
+            "confidence_interval": [
+              null,
+              null
+            ]
+          },
+          "ctf_gap": {
+            "estimate": null,
+            "confidence_interval": [
+              null,
+              null
+            ]
+          }
+        },
+        "1": {
+          "mean_change": {
+            "estimate": null,
+            "confidence_interval": [
+              null,
+              null
+            ]
+          },
+          "ctf_gap": {
+            "estimate": null,
+            "confidence_interval": [
+              null,
+              null
+            ]
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "selection": "all_pairs"
+  }
+}

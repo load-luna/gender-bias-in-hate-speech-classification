@@ -1,0 +1,9 @@
+# Balance male and female groups within each task class.
+# The mean strategy preserves the class total, including any remainder.
+mitigation:
+  resampling:
+    enabled: true
+    strategy: mean
+    target_gender:
+    - 0
+    - 1

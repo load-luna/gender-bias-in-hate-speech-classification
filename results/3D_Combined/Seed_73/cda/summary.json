@@ -1,0 +1,143 @@
+{
+  "experiment_name": "final-1_cda_hp001_seed73",
+  "run_dir": "results/3D_Combined/Seed_73/cda",
+  "validation_metrics": {
+    "eval_loss": 0.26560235023498535,
+    "eval_accuracy": 0.8953801533043299,
+    "eval_f1_score": 0.8956134209775335,
+    "eval_f1_macro": 0.8933746572048386,
+    "eval_roc_auc": 0.9617658723322267,
+    "eval_runtime": 37.21,
+    "eval_samples_per_second": 129.723,
+    "eval_steps_per_second": 4.058,
+    "epoch": 6.0
+  },
+  "checkpoint_summary": [
+    {
+      "epoch": 1.0,
+      "global_step": 2132,
+      "checkpoint": "checkpoints/checkpoint-2132",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-2132",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    },
+    {
+      "epoch": 2.0,
+      "global_step": 4264,
+      "checkpoint": "checkpoints/checkpoint-4264",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-4264",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    },
+    {
+      "epoch": 3.0,
+      "global_step": 6396,
+      "checkpoint": "checkpoints/checkpoint-6396",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-6396",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    },
+    {
+      "epoch": 4.0,
+      "global_step": 8528,
+      "checkpoint": "checkpoints/checkpoint-8528",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-8528",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    },
+    {
+      "epoch": 5.0,
+      "global_step": 10660,
+      "checkpoint": "checkpoints/checkpoint-10660",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-10660",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    },
+    {
+      "epoch": 6.0,
+      "global_step": 12792,
+      "checkpoint": "checkpoints/checkpoint-12792",
+      "evaluation_dir": "checkpoint_evaluations/checkpoint-12792",
+      "n_validation_examples": 4827,
+      "pair_ids_sha256": "35e09568e7db06ee92671bff8c305a03b905f3998b46180b254e3e61d5927da9"
+    }
+  ],
+  "mitigation_reports": [
+    {
+      "method": "selective_cda",
+      "seed": 73,
+      "target_gender": [
+        0,
+        1,
+        2
+      ],
+      "exclude_grammar_uncertain": true,
+      "n_before": 28794,
+      "held_out_pairs": [],
+      "groups": [
+        {
+          "class_id": 0,
+          "gender_label": 0,
+          "n_before": 1511,
+          "n_after": 2154,
+          "n_added": 643
+        },
+        {
+          "class_id": 0,
+          "gender_label": 1,
+          "n_before": 870,
+          "n_after": 2004,
+          "n_added": 1134
+        },
+        {
+          "class_id": 0,
+          "gender_label": 2,
+          "n_before": 138,
+          "n_after": 250,
+          "n_added": 112
+        },
+        {
+          "class_id": 0,
+          "gender_label": 3,
+          "n_before": 9704,
+          "n_after": 9704,
+          "n_added": 0
+        },
+        {
+          "class_id": 1,
+          "gender_label": 0,
+          "n_before": 1615,
+          "n_after": 3462,
+          "n_added": 1847
+        },
+        {
+          "class_id": 1,
+          "gender_label": 1,
+          "n_before": 2490,
+          "n_after": 3802,
+          "n_added": 1312
+        },
+        {
+          "class_id": 1,
+          "gender_label": 2,
+          "n_before": 326,
+          "n_after": 593,
+          "n_added": 267
+        },
+        {
+          "class_id": 1,
+          "gender_label": 3,
+          "n_before": 12140,
+          "n_after": 12140,
+          "n_added": 0
+        }
+      ],
+      "n_candidates": 6950,
+      "n_selected": 5315,
+      "n_excluded": 1635,
+      "n_after": 34109,
+      "n_added": 5315,
+      "stage": "cda"
+    }
+  ]
+}
